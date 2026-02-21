@@ -1,1 +1,309 @@
-/* Add styles here */
+/* General Body and Typography */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #1a73e8; /* Google Blue */
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 40px;
+}
+
+/* Section Styles */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 1.5em;
+}
+
+/* Button Styles */
+.button-primary, .auth-link, .add-score-btn {
+    display: inline-block; /* Ensure buttons behave consistently */
+    background-color: #1a73e8;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    border: none; /* Remove default border */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+.button-primary:hover, .auth-link:hover, .add-score-btn:hover {
+    background-color: #155ab6;
+}
+
+.button-secondary {
+    display: inline-block;
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.button-secondary:hover {
+    background-color: #bdbdbd;
+}
+
+.button-danger {
+    display: inline-block;
+    background-color: #d93025; 
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.button-danger:hover {
+    background-color: #b02618;
+}
+
+.detail-btn-cell {
+    display: inline-block;
+    background-color: #e8f0fe; 
+    color: #1a73e8; 
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.detail-btn-cell:hover {
+    background-color: #1a73e8; 
+    color: white; 
+}
+
+/* Page Actions at the bottom */
+.page-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+}
+
+/* Table Styles */
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow: hidden; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    vertical-align: middle; 
+    border-bottom: 1px solid #eee;
+}
+
+table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Recent Score Card (Detailed View) & Other Cards */
+.score-card.detailed-view, .score-card-container, .form-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+    padding: 20px;
+}
+
+.score-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.score-card-header-info h3 {
+    font-size: 1.4em; 
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.score-card-header-info p {
+    font-size: 0.9em;
+    color: #666;
+    margin: 0;
+}
+
+.score-card-final-score {
+    font-size: 3.5em; 
+    font-weight: bold;
+    color: #1a73e8; 
+    line-height: 1; 
+}
+
+/* --- Authentication Page Styles (Enhanced) --- */
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #e9eef2;
+    background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23bbcedd' fill-opacity='0.4' fill-rule='evenodd'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-box {
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07), 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.auth-header h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #1a73e8;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.auth-header p {
+    color: #666;
+    font-size: 1.1em;
+    margin: 0;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #555;
+    font-size: 0.95em;
+}
+
+.form-control {
+    width: 100%;
+    padding: 15px;
+    font-size: 1em;
+    border: 1px solid #dcdfe2;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 4px rgba(26, 115, 232, 0.15);
+}
+
+.auth-form .button-primary {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.1em;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.2);
+}
+
+.auth-form .button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(26, 115, 232, 0.3);
+}
+
+.auth-toggle-link {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.auth-toggle-link a {
+    color: #1a73e8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-toggle-link a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: #d93025;
+    background-color: #fce8e6;
+    border: 1px solid #f9d3d0;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    display: none;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>골프 스코어 - 회원가입</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="auth-header">
+                <h2>골프 스코어</h2>
+                <p>가입하여 스코어를 기록하고 관리하세요.</p>
+            </div>
+
+            <div id="error-message" class="error-message"></div>
+
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label for="username">이름</label>
+                    <input type="text" id="username" name="username" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">비밀번호</label>
+                    <input type="password" id="password" name="password" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">비밀번호 확인</label>
+                    <input type="password" id="confirm-password" name="confirm-password" class="form-control" required>
+                </div>
+                <button type="submit" class="button-primary">가입하기</button>
+            </form>
+
+            <div class="auth-toggle-link">
+                <p>이미 계정이 있으신가요? <a href="auth.html">로그인</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="register.js"></script>
+</body>
+</html>

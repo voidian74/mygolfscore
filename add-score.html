@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>새 스코어 기록</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="edit-score.css"> <!-- edit-score.css를 재사용 -->
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <div class="form-header">
+                <h2>새 스코어 기록</h2>
+            </div>
+
+            <form id="add-score-form">
+                <div class="form-section">
+                    <div class="form-grid-info">
+                        <div class="form-group">
+                            <label for="golf-course">골프장 이름</label>
+                            <input type="text" id="golf-course" name="golf-course" required>
+                        </div>
+                        <div class="form-group-inline">
+                            <div class="form-group">
+                                <label for="date">날짜</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">시간</label>
+                                <input type="time" id="time" name="time">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <div class="table-container">
+                        <table id="add-score-table">
+                            <thead>
+                                <tr>
+                                    <th>Hole</th>
+                                    <th>Par</th>
+                                    <th>Over</th>
+                                    <th>Score</th>
+                                </tr>
+                            </thead>
+                            <tbody id="score-inputs">
+                                <!-- JavaScript가 여기에 홀 정보를 동적으로 생성합니다. -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="form-group-share">
+                    <input type="checkbox" id="is-public-checkbox" name="isPublic">
+                    <label for="is-public-checkbox">함께 라운드한 멤버에게 공유합니다.</label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="button-primary">저장</button>
+                    <a href="#" id="cancel-btn" class="button-secondary">취소</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script type="module" src="add-score.js"></script>
+</body>
+</html>

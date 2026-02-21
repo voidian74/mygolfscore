@@ -1,0 +1,151 @@
+/* Form Container and Layout */
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-header h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Form Groups & Grids */
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-grid-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.form-group-inline {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels and Inputs */
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="time"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+/* Score Table Styling */
+#edit-score-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#edit-score-table th, 
+#edit-score-table td {
+    text-align: center;
+    padding: 8px;
+    vertical-align: middle;
+}
+
+#edit-score-table thead th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+}
+
+#edit-score-table tbody td {
+    border-bottom: 1px solid #eee;
+}
+
+/* Number Spinner Component */
+.number-input-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number-input-spinner input[type="number"] {
+    width: 50px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-right: none;
+    font-size: 1em;
+    padding: 8px 0;
+    -moz-appearance: textfield;
+}
+
+.number-input-spinner input[type="number"]::-webkit-outer-spin-button,
+.number-input-spinner input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.number-input-spinner input[type="number"]:read-only {
+     background-color: #f0f0f0;
+    border-color: #ddd;
+    color: #777;
+}
+
+.spinner-btn {
+    width: 30px;
+    height: 38px;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    font-size: 1.2em;
+    line-height: 1;
+    color: #333;
+}
+
+.spinner-btn.minus {
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+.spinner-btn.plus {
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.spinner-btn:hover {
+    background-color: #e9ecef;
+}
+
+/* Action Buttons */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}

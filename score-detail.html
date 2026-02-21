@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스코어 상세 정보</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="section-header">
+            <h2>스코어 상세 정보</h2>
+        </div>
+        <div id="score-detail-container">
+            <div id="loading-container">
+                <p>스코어 정보를 불러오는 중입니다...</p>
+            </div>
+            <div class="score-card detailed-view" id="score-card-content" style="display: none;">
+                <div class="score-card-header">
+                     <div class="score-card-header-info">
+                        <h3 id="golf-course"></h3>
+                        <p id="score-date"></p>
+                    </div>
+                    <div class="score-card-actions">
+                         <div class="score-card-final-score" id="total-score"></div>
+                    </div>
+                </div>
+                <div class="score-card-details-table table-container">
+                     <table id="score-table">
+                        <thead>
+                            <tr>
+                                <th>Hole</th>
+                                <th>Par</th>
+                                <th>Over</th>
+                                <th>Score</th>
+                            </tr>
+                        </thead>
+                        <tbody id="score-table-body">
+                            <!-- 홀별 스코어 데이터가 여기에 동적으로 추가됩니다 -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="form-group-share" style="padding: 15px; justify-content: flex-end;">
+                    <input type="checkbox" id="is-public-display" name="isPublic" disabled>
+                    <label for="is-public-display">함께 라운드한 멤버에게 공유합니다.</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-actions">
+            <a href="#" id="edit-score-btn" class="button-primary" style="display: none;">수정</a>
+            <button id="delete-score-btn" class="button-danger" style="display: none;">삭제</button>
+            <a href="index.html" class="button-secondary">목록으로</a>
+        </div>
+    </main>
+
+    <script type="module" src="score-detail.js"></script>
+</body>
+</html>
